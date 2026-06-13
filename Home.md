@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project-X Wiki 首页
 
 欢迎来到 **Project-X（五中智能试卷管理系统）** 的官方 Wiki！
@@ -70,3 +71,6 @@
 
 > **由五中人，为五中人，服务五中教学。**
 > *Project-X —— 让技术回归校园，让智慧赋能教育。*
+=======
+Welcome to the Project-X wiki!
+>>>>>>> 2b0bef03215cfc207a1df91d2c0ac3c84855e571
